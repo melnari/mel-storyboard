@@ -4,9 +4,9 @@ Mel-Storyboard is a Foundry Virtual Tabletop module for planning branching stori
 
 ## Release and compatibility
 
-- Current version: `1.0.1`
+- Current version: `1.0.2`
 - Minimum Foundry VTT version: `14`
-- Verified Foundry VTT version: `14.370`
+- Verified Foundry VTT version: `14.371`
 - Supported languages: English, German, French, Spanish, and Dutch
 - License: Apache License 2.0
 

@@ -6,9 +6,9 @@ Mel-Storyboard is a Foundry Virtual Tabletop module for Game Masters. It provide
 
 This document describes the current implementation:
 
-- module version: 1.0.1;
+- module version: 1.0.2;
 - minimum Foundry VTT version: 14;
-- verified Foundry VTT version in module.json: 14.370;
+- verified Foundry VTT version in module.json: 14.371;
 - English reference localization with German, French, Spanish, and Dutch translations;
 - shared board storage in the world setting mel-storyboard.sceneBoard;
 - current board schema: STORE_SCHEMA_VERSION = 5.
